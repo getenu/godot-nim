@@ -46,7 +46,7 @@ proc contains*(self: AABB; point: Vector3): bool {.inline.} =
   result =
     point.x >= self.position.x and point.x <= self.position.x + self.size.x and
     point.y >= self.position.y and point.y <= self.position.y + self.size.y and
-    point.z >= self.position.x and point.z <= self.position.z + self.size.z
+    point.z >= self.position.z and point.z <= self.position.z + self.size.z
 
 proc getSupport*(self: AABB; dir: Vector3): Vector3 {.inline.} =
   getGDNativeAPI().aabbGetSupport(self, dir).toVector3()
